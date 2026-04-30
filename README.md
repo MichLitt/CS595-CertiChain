@@ -11,8 +11,8 @@ The local demo runs on Anvil and shows the complete workflow across three roles:
 - **Verifier**: an employer or third party that verifies credential status.
 
 See [docs/CS595_CertiChain_Proposal.pdf](docs/CS595_CertiChain_Proposal.pdf)
-for the original proposal and [docs/PLAN.md](docs/PLAN.md) for the implementation
-plan.
+for the original proposal and [docs/Architecture.md](docs/Architecture.md) for
+the system architecture.
 
 ## Features
 
@@ -381,7 +381,7 @@ tools/        Python CLIs: hash, Slither report, gas report
 tests_py/     pytest suite for Python tools
 storage/      off-chain credential documents, gitignored except .gitkeep
 reports/      generated analysis output, gitignored except .gitkeep
-docs/         proposal PDF and implementation plan
+docs/         proposal PDF and architecture notes
 ```
 
 ## License
