@@ -1,0 +1,14 @@
+AI Acknowledgments and External Resources
+AI tools, including OpenAI ChatGPT/Codex, were used as supporting tools during the development of CertiChain. AI assistance contributed to basic code drafting, documentation wording, debugging suggestions, test-case brainstorming, and explanation of Solidity, Foundry, Python, and frontend-related issues. All AI-assisted code and text were reviewed, modified, tested, and integrated by the project team. The final system design, smart contract behavior, testing results, security analysis, and conclusions remain the responsibility of the team.
+
+The project also used or referenced the following external resources:
+
+OpenZeppelin Contracts for Solidity access-control components such as Ownable.
+Foundry and forge-std for smart contract development, testing, deployment scripts, and gas reports.
+Solidity Documentation for language syntax, ABI encoding, and smart contract behavior.
+Slither for static analysis of Solidity contracts.
+ethers.js v6 and MetaMask for the browser-based demo interface.
+Ethereum Sepolia, Anvil, and Etherscan for testnet deployment, local testing, and contract/transaction inspection.
+Python 3.12, uv, Click, eth-utils, pytest, and Ruff for project tooling, hashing utilities, testing, and formatting.
+Blockcerts and EBSI as background references for digital credential verification systems.
+All external libraries and tools were used under their respective licenses. No private keys, production credentials, or sensitive student records were provided to AI tools.
